@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1782457481" />
+    <testcase name="test_jump" classname="test_jump" file="/home/wishuser/wish25-course/3_riscv/sim_submodules/test_jump.py" lineno="19" time="2.3653666973114014" sim_time_ns="1705.101" ratio_time="720.8611679271999" />
+  </testsuite>
+</testsuites>
